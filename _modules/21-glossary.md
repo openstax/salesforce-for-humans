@@ -98,7 +98,7 @@ Short definitions for the terms you'll hear in meetings and see on screen. Each 
 
 **Lead.** A person who isn't confirmed yet, usually a new instructor who just signed up on openstax.org. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 
-**Lead Verification Queue.** The one queue of open instructor Leads that need a person. Work the "Lead Verification Queue: by priority" list view top-down. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
+**Lead Verification Queue.** The one queue of open instructor Leads that need a person. Work the "Lead Verification Queue" list view top-down. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 
 **Lifecycle Stage.** A bucket (New, Nurturing, MQL, SQL) based on the Pardot score. It's a score bucket, not a sales judgment. See [Reading a Contact]({{ '/modules/11-reading-a-contact/' | relative_url }}).
 

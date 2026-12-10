@@ -42,7 +42,7 @@ Personal domains like gmail.com are never used. Most Leads find a school this wa
 
 SheerID checks most signups automatically, and most people never reach a human. If SheerID can't decide, the Lead needs a person. An AI assistant reads it first and writes a recommendation and summary in the fields that start with "AI FV" (AI FV Recommendation, AI FV Summary). **The AI advises. A person decides.**
 
-The reviewer opens the Lead and uses the **Verify** action, a guided screen flow. The list views "AI says approve", "AI says reject", "AI asks for documents", "School not matched", and "Verified not converted" sort the work.
+The reviewer opens the Lead and uses the **Verify** action, a guided screen flow. The list views "Tier 1: Verification waiting", "Tier 3: School not matched", "Tier 3: AI says reject", "Tier 3: AI asks for documents", and "Tier 3: Verified, not a contact yet" sort the work.
 
 The **FV Status** field shows where a person stands. Its values appear exactly like this, which matters when you filter a list view:
 
@@ -72,7 +72,7 @@ Two transactional emails come from this path: a reminder about three days after 
 
 ## The Lead Verification Queue
 
-The **Lead Verification Queue** (called the SDR Queue until December 2026, and the CX lead queue before that) is one list of open instructor Leads that need a person. CX works it until the SDR role is fully in place. Every Lead carries an **SDR Priority Tier** and a plain-language **SDR Priority Reason**. Open the list view "Lead Verification Queue: by priority" and work from the top.
+The **Lead Verification Queue** (called the SDR Queue until December 2026, and the CX lead queue before that) is one list of open instructor Leads that need a person. CX works it until the SDR role is fully in place. Every Lead carries an **SDR Priority Tier** and a plain-language **SDR Priority Reason**. Open the list view "Lead Verification Queue" and work from the top. Tiers 1 to 3 also have views of their own, named by tier, such as "Tier 2: Hot intent".
 
 | Tier | Name | Who is in it |
 |---|---|---|

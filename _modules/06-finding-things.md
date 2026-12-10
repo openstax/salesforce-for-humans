@@ -32,7 +32,7 @@ Search covers records you're allowed to see, so an empty result doesn't always m
 
 A **list view** is a saved filter on one object, with the columns you chose. Search finds one record. A list view is for the days when you work through a group: your schools, this week's open Cases, instructors waiting on verification.
 
-Several already exist. The Lead Verification Queue has "Lead Verification Queue: by priority", and CX has views for Cases. Build your own for anything you check regularly.
+Several already exist. The Lead Verification Queue has a view for the whole queue and one for each of its first three tiers, and CX has views for Cases. Build your own for anything you check regularly.
 
 ### Build one
 
