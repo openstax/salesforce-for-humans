@@ -18,7 +18,7 @@ Before you edit anything, it helps to know who else is writing to the record. Ma
 
 | Created or updated by | What it touches | Your role |
 |---|---|---|
-| **openstax.org and OpenStax Accounts** | New instructor signups become Leads. Form submissions land on records. Changes to a school or Contact in Salesforce reach the person's OpenStax account within about an hour. | Review Leads that need a person (see the SDR Queue). Fix school and Contact details. |
+| **openstax.org and OpenStax Accounts** | New instructor signups become Leads. Form submissions land on records. Changes to a school or Contact in Salesforce reach the person's OpenStax account within about an hour. | Review Leads that need a person (see the Lead Verification Queue). Fix school and Contact details. |
 | **Account Engagement** (Pardot) | Score, grade, email activity, and bounce status on Leads and Contacts. It reads opt-outs, Adoption Status, and school type from Salesforce. | Record opt-out requests. Don't edit its fields. |
 | **Assignable nightly loads** | Courses, assignments, access, access codes, and payments, plus school fit fields. | Read only. Edits are overwritten. |
 | **AI case classification** | Soon after an email, web, or chat Case arrives, it fills Summary, Type, Reason, and other tags, and flags spam. | Correct Product, Feature, or Issue if they're wrong. |

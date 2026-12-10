@@ -70,7 +70,7 @@ Short definitions for the terms you'll hear in meetings and see on screen. Each 
 
 ## F
 
-**Find Me A Home.** The placeholder school given to a Lead when automation can't match a real one. A person in the SDR Queue picks the right school. This is by design. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
+**Find Me A Home.** The placeholder school given to a Lead when automation can't match a real one. A person in the Lead Verification Queue picks the right school. This is by design. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 
 **FV / FV Status.** Faculty Verification, and the field that tracks it: pending, confirmed faculty, rejected faculty, plus SheerID expired or error. Confirmed faculty get instructor resources. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 
@@ -97,6 +97,8 @@ Short definitions for the terms you'll hear in meetings and see on screen. Each 
 **Last Engagement Date.** The most recent sign of life from a person: marketing activity, a Case, a confirmed adoption, a campaign response, or an email open. See [Reading a Contact]({{ '/modules/11-reading-a-contact/' | relative_url }}).
 
 **Lead.** A person who isn't confirmed yet, usually a new instructor who just signed up on openstax.org. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
+
+**Lead Verification Queue.** The one queue of open instructor Leads that need a person. Work the "Lead Verification Queue: by priority" list view top-down. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 
 **Lifecycle Stage.** A bucket (New, Nurturing, MQL, SQL) based on the Pardot score. It's a score bucket, not a sales judgment. See [Reading a Contact]({{ '/modules/11-reading-a-contact/' | relative_url }}).
 
@@ -136,7 +138,7 @@ Short definitions for the terms you'll hear in meetings and see on screen. Each 
 
 **SDR Priority Tier.** A rating on each Lead: 1 Verification waiting, 2 Hot intent, 3 Finish the match, 4 Warm, 5 Cold list, or Hold. It comes with a plain-language reason. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 
-**SDR Queue.** The one queue of open instructor Leads that need a person. Work the "SDR Queue: by priority" list view top-down. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
+**SDR Queue.** The old name for the Lead Verification Queue, used until December 2026. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 
 **SheerID.** The service that automatically checks whether a new signup is a real instructor. See [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }}).
 

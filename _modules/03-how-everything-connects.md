@@ -56,7 +56,7 @@ This matters for work that happens above the school level. A K12 conversation wi
 The web is the same for everyone. What changes is where you enter it.
 
 - **CX** opens a Contact during a call and sees the school, adoption history, and earlier Cases.
-- **Sales and the SDR** start from a school or the SDR Queue: who teaches there, what's adopted, where Assignable fits.
+- **Sales and the SDR** start from a school or the Lead Verification Queue: who teaches there, what's adopted, where Assignable fits.
 - **Marketing** builds audiences from Contact fields like Adoption Status, Engagement Tier, and subject interest.
 - **Fundraising** works from donor Contacts and Donation opportunities.
 - **Finance** looks at Opportunities, such as Assignable payments and orders.
