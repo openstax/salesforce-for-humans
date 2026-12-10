@@ -54,7 +54,7 @@ Only certain people can mark an Assignable Instructor opportunity Closed Won.
 Confirmed adoptions no longer create Assignable opportunities on their own. Here is the path:
 
 1. An instructor fills in the **Assignable Interest Form**.
-2. Salesforce creates a Lead in the SDR Queue at Tier 2 (Hot intent), and a **Qualify Interest** task for the school's owner.
+2. Salesforce creates a Lead in the Lead Verification Queue at Tier 2 (Hot intent), and a **Qualify Interest** task for the school's owner.
 3. A person opens the opportunity when there's real interest: the **Open an opportunity** button, the **Create Assignable Opportunity** action on a Contact, or **New Assignable Opportunity** on an Account.
 
 Dana Brooks, an Algebra 1 teacher at Willow Creek High School, might do exactly this. Her interest form creates a Tier 2 Lead (see [From Signup to Contact]({{ '/modules/10-from-signup-to-contact/' | relative_url }})), and whoever owns Willow Creek gets a task to qualify it.

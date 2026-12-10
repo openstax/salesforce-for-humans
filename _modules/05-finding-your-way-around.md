@@ -46,7 +46,7 @@ Five minutes of tidying in your first week saves you clicks for as long as you w
 
 Home is the first tab. What you see depends on your role, because the page is built from components and each team gets the ones that help it. You may see some or all of these:
 
-- **SDR Queue: work next.** The instructor Leads that need a person, ordered by priority. The Sales Development Rep (SDR) and CX work from here.
+- **Lead Verification Queue: work next.** The instructor Leads that need a person, ordered by priority. The Sales Development Rep (SDR) and CX work from here.
 - **My opportunities.** Your open opportunities, with what to do next for each.
 - **School brief.** Pick a school and get a one-screen summary of it. Handy right before a call.
 - **Home Funnels.** "This school year" views of the adoption and Assignable funnels.
@@ -54,7 +54,7 @@ Home is the first tab. What you see depends on your role, because the page is bu
 
 The design rule is that every component ends in an action, in plain words. If a card tells you something and gives you nowhere to go with it, tell the Data Intelligence team in #data-intel.
 
-![A Home page with SDR Queue, My opportunities, School brief, Home Funnels, and Today's tasks components.]({{ '/assets/images/home-page.svg' | relative_url }})
+![A Home page with Lead Verification Queue, My opportunities, School brief, Home Funnels, and Today's tasks components.]({{ '/assets/images/home-page.svg' | relative_url }})
 
 ## List, Record, Related Record
 

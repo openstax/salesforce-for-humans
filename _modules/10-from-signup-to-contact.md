@@ -1,13 +1,13 @@
 ---
 number: 10
 part: 3
-title: "From Signup to Contact — Leads, Faculty Verification, and the SDR Queue"
+title: "From Signup to Contact — Leads, Faculty Verification, and the Lead Verification Queue"
 short_title: "Signup to Contact"
 description: "How a new openstax.org signup becomes a Lead, gets matched to a school, is verified as faculty, and becomes a Contact."
 key_points:
   - "A **Lead** is a person we haven't confirmed yet. A **Contact** is a confirmed instructor or partner."
   - "Automation matches the school and runs verification. When it can't decide, an AI recommends and **a person decides**."
-  - "Work the **SDR Queue** top-down by priority tier. A Merged Lead is finished: work the Contact."
+  - "Work the **Lead Verification Queue** top-down by priority tier. A Merged Lead is finished: work the Contact."
 ---
 
 Almost every instructor Salesforce knows about started as a signup on openstax.org. This module follows one of them from the moment they click "Create account" to the day they are a confirmed Contact, and shows where a person (maybe you) steps in. If you work in Customer Experience (CX) or the Sales Development Rep (SDR) role, this is your daily path.
@@ -32,7 +32,7 @@ Salesforce tries three lookups, in order, and stops at the first that works:
 2. The school or company Sam typed on the signup form.
 3. Sam's email domain, compared with the website domains stored on school Accounts.
 
-Personal domains like gmail.com are never used. Most Leads find a school this way. If nothing matches, the Lead gets a placeholder school called **Find Me A Home** and lands in the SDR Queue so a person can choose the right one. That placeholder is intentional, not an error.
+Personal domains like gmail.com are never used. Most Leads find a school this way. If nothing matches, the Lead gets a placeholder school called **Find Me A Home** and lands in the Lead Verification Queue so a person can choose the right one. That placeholder is intentional, not an error.
 
 <div class="callout callout-green" markdown="1">
 **Try it:** On a Lead sitting at Find Me A Home, search for the real school by name or website domain and pick it, rather than leaving the placeholder. Capturing the email domain on any form you build helps the next person.
@@ -70,9 +70,9 @@ A change to a person's school or Contact in Salesforce reaches their OpenStax ac
 
 Two transactional emails come from this path: a reminder about three days after an unfinished signup, and a welcome when someone becomes confirmed faculty. They're separate from marketing email.
 
-## The SDR Queue
+## The Lead Verification Queue
 
-The **SDR Queue** (called the CX lead queue until 2 November 2026) is one list of open instructor Leads that need a person. CX works it until the SDR role is fully in place. Every Lead carries an **SDR Priority Tier** and a plain-language **SDR Priority Reason**. Open the list view "SDR Queue: by priority" and work from the top.
+The **Lead Verification Queue** (called the SDR Queue until December 2026, and the CX lead queue before that) is one list of open instructor Leads that need a person. CX works it until the SDR role is fully in place. Every Lead carries an **SDR Priority Tier** and a plain-language **SDR Priority Reason**. Open the list view "Lead Verification Queue: by priority" and work from the top.
 
 | Tier | Name | Who is in it |
 |---|---|---|
@@ -83,7 +83,7 @@ The **SDR Queue** (called the CX lead queue until 2 November 2026) is one list o
 | 5 | Cold list | Not urgent |
 | Hold | Hold | Parked on purpose |
 
-A **Send to SDR Queue** checkbox on a Lead keeps it in the queue. The home page "SDR Queue: work next" component shows the same list, filtered by tier.
+A **Send to Lead Verification Queue** checkbox on a Lead keeps it in the queue. The home page "Lead Verification Queue: work next" component shows the same list, filtered by tier.
 
 <div class="callout callout-blue" markdown="1">
 **Good to know:** To find Leads still waiting, filter on Status = Open. Older closed Leads can show a stale "pending" verification status. Lead Status values are Open, Unqualified, Lost, Merged, and Converted. A Merged Lead is finished; work the Contact, which now holds everything.
